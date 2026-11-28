@@ -2,6 +2,16 @@
 
 Real-time clickstream analytics pipeline: events flow from a Python producer through Kafka, get consumed into Postgres, and are served by a TypeScript analytics API.
 
+## Verification
+
+The analytics API installed from its tracked npm lockfile and compiled with TypeScript. Both Python entry points and the four-service Compose configuration parsed. This check did not start Kafka, PostgreSQL, or the analytics API.
+
+```bash
+cd analytics
+npm ci
+npm run build
+```
+
 ## Demo
 
 ```bash
